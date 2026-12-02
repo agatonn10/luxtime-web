@@ -27,37 +27,40 @@
     <p class="nota-filtros">Filtros visuales de demostración; todavía no aplican cambios al catálogo.</p>
     <div class="filtro-1">
       <label for="material">filtrado material</label> <!-- nombre del boton -->
-      <select name="" id="material">
-        <option value="">opcion 1</option>
-        <option value="">opcion 2</option> 
-        <option value="">opcion 3</option> 
+      <select id="material" name="material" disabled aria-label="Filtro de material no disponible">
+        <option value="">Seleccionar material</option>
+        <option value="acero">Acero inoxidable</option>
+        <option value="cuero">Cuero</option>
+        <option value="titanio">Titanio</option> 
       </select>
     </div>
 <!-- boton 2 -->
     <div class="filtro-2">
       <label for="referencia">filtrado referencia:</label>
-      <select name="" id="referencia">
-        <option value="">opcion 1</option>
-        <option value="">opcion 2</option>
-        <option value="">opcion 3</option>
+      <select id="referencia" name="referencia" disabled aria-label="Filtro de referencia no disponible">
+        <option value="">Seleccionar referencia</option>
+        <option value="clasico">Clásico</option>
+        <option value="deportivo">Deportivo</option>
+        <option value="elegante">Elegante</option>
       </select>
     </div>
 <!-- boton 3 -->
     <div class="filtro-3">
       <label for="precios">rango de precios</label>
-      <select name="" id="precios">
-        <option value="">opcion 1</option>
-        <option value="">opcion 2</option>
-        <option value="">opcion 3</option>
+      <select id="precios" name="precios" disabled aria-label="Filtro de precios no disponible">
+        <option value="">Seleccionar rango</option>
+        <option value="0-5000000">Hasta $5.000.000</option>
+        <option value="5000000-15000000">$5.000.000–$15.000.000</option>
+        <option value="15000000+">Más de $15.000.000</option>
       </select>
     </div>
 
     <!-- boton 4 -->
      <div class="filtro-4">
       <label for="vista">opcion de vista</label>
-      <select name="" id="vista">
-        <option value="">Grid</option>
-        <option value="">Lista</option>
+      <select id="vista" name="vista" disabled aria-label="Vista alternativa no disponible">
+        <option value="grid">Cuadrícula</option>
+        <option value="list">Lista</option>
       </select>
 
      </div>
