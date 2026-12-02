@@ -1,169 +1,71 @@
-# 🌐 LuxTime - Sitio Web Corporativo
+# LuxTime — Prototipo web académico
 
-🚀 **Ejecución en Netlify:**  
-[🔗 Ver sitio desplegado aquí](https://luxtime-0.netlify.app/)
+LuxTime es un proyecto académico individual que desarrollé para practicar la construcción de un sitio web de presentación y catálogo para una marca conceptual de relojería.
 
----
+> **Importante:** LuxTime no representa una empresa real. Los productos, precios, existencias, historia corporativa, premios, testimonios y datos de contacto son contenido de demostración. El sitio no procesa compras ni envía formularios.
 
-## En Proceso (no terminado)
+## Sitio publicado
 
-Lograremos finalizar la pagina web si quieres usarla lo puedes hacer tienes libre criterio pero eso si da creditos por lo menos.
+[Ver prototipo en Netlify](https://luxtime-0.netlify.app/)
 
-## 🕰️ Descripción del Proyecto
+## Objetivo
 
-**LuxTime** es un sitio web corporativo diseñado para representar la identidad, productos y trayectoria de la marca.  
-El proyecto consiste en una maqueta **HTML y CSS pura**, enfocada en la estructura visual, diseño responsivo y simulación de interactividad, **sin uso de JavaScript funcional ni backend**.
+Explorar la estructura de un sitio multipágina, la presentación visual de productos y la organización de contenido para una marca conceptual.
 
----
+## Secciones
 
-## 🎯 Objetivo
+- **Inicio:** presentación de la marca y selección de relojes destacados.
+- **Catálogo:** cuadrícula de productos de ejemplo.
+- **Historia:** narrativa conceptual, valores y contenido visual de demostración.
+- **Contacto:** formulario visual sin conexión a un servicio de envío.
 
-Entregar un prototipo visual completo del sitio oficial de **LuxTime**, cumpliendo con las guías de diseño, estructura y experiencia de usuario propuestas en la planificación inicial (**wireframes**).
+## Tecnologías
 
----
+- HTML5
+- CSS3
+- Flexbox y CSS Grid
+- Media queries y animaciones CSS
+- JavaScript básico para mostrar el estado demostrativo del formulario
 
-## 🧩 Estructura del Proyecto
-
-El sitio se compone de las siguientes secciones principales:
-
-### 🏠 Página de Inicio (Home)
-- **Banner principal:**  
-  - Imagen destacada rotando automáticamente (simulación con animaciones CSS).  
-  - Texto superpuesto y botón de llamada a la acción.  
-
-- **Sección de relojes destacados:**  
-  - 6 modelos principales con nombre, precio, rating, enlace y botón “Ver detalles”.  
-
-- **Resumen de la historia corporativa:**  
-  - Línea de tiempo visual.  
-  - Contexto, crecimiento, identidad, valores y logros.  
-  - Imágenes comparativas, videos y testimonios.
-
----
-
-### 🛍️ Catálogo de Relojes
-- **Grid de 20 productos destacados** con:
-  - Imagen, nombre, precio y etiqueta de disponibilidad.  
-  - Diseño en tarjetas utilizando **Flexbox o Grid**.  
-  - Sin filtros ni lógica funcional (solo representación visual).  
-
----
-
-### ⌚ Detalle del Producto
-- Imagen ampliada con efecto **zoom al hover**.  
-- Descripción técnica: materiales, tamaño, peso.  
-- Opciones de personalización (simuladas): grabado y cambio de correa.  
-- Productos relacionados en un **carrusel horizontal**.
-
----
-
-### 🏢 Historia de la Empresa
-- Línea del tiempo interactiva con los principales **hitos y fechas clave**.  
-- **Galería visual estilo mosaico** mostrando la evolución de la empresa.  
-
----
-
-### 📩 Contacto
-- **Formulario de contacto** con campos:  
-  - Nombre completo  
-  - Correo electrónico  
-  - Teléfono  
-  - Mensaje  
-
-- **Validación visual con CSS** (marcado de campos vacíos o incorrectos).  
-- Información adicional:  
-  - Correo y teléfono de contacto directo.  
-  - Enlaces a redes sociales oficiales.  
-
----
-
-### ⚙️ Footer
-Incluye:
-- Nombre de la empresa  
-- Año actual + copyright  
-- Correo de contacto  
-- Enlace al perfil del desarrollador  
-
-Desarrollado con **Flexbox** para garantizar buena alineación y adaptabilidad.
-
----
-
-## 📱 Diseño Responsive
-
-El sitio se adapta correctamente a diferentes dispositivos gracias a **media queries** en tres breakpoints principales:
-
-- Móviles (≤ 600px)  
-- Tablets (601px – 1024px)  
-- Escritorio (≥ 1025px)
-
----
-
-## 📁 Estructura del Repositorio
+## Estructura
 
 ```
-LuxTime/
-│
+luxtime-web/
 ├── assets/
 │   └── images/
-│       ├── banner1.jpg
-│       ├── banner2.jpg
-│       └── banner3.jpg
 ├── css/
-│   └── styles.css
+│   ├── catalogo.css
+│   ├── contacto.css
+│   └── historia.css
+├── html/
+│   ├── catalogo.html
+│   ├── contacto.html
+│   └── historia.html
 ├── index.html
+├── styles.css
 └── README.md
 ```
 
+## Estado y limitaciones conocidas
 
----
+Este repositorio contiene un prototipo frontend, no una tienda electrónica terminada.
 
+- No hay backend, base de datos, carrito, pagos ni gestión real de inventario.
+- El formulario de contacto no transmite información.
+- Los filtros y el selector de vista del catálogo son controles visuales y permanecen deshabilitados.
+- Las fotografías definitivas de los 20 modelos del catálogo están pendientes; se utiliza una imagen neutral de reemplazo.
+- La información de la marca es ficticia y debe mantenerse identificada como contenido conceptual.
 
----
+## Autoría
 
-## 🧠 Tecnologías Utilizadas
+Proyecto académico desarrollado individualmente por **Agatonn10**.
 
-- **HTML5** – Estructura semántica.  
-- **CSS3** – Diseño, animaciones y responsividad.  
-- **Flexbox / Grid Layout** – Organización de contenido adaptable.  
-- **Media Queries** – Adaptación visual en distintos dispositivos.
+- GitHub: https://github.com/agatonn10
 
----
+## Próximas mejoras
 
-## 🧾 Convenciones de Commit
-
-Se siguió el formato de **Conventional Commits** para mantener un historial ordenado:
-- `feat:` nueva funcionalidad o sección.  
-- `fix:` corrección visual o de estructura.  
-- `style:` cambios de estilos CSS.  
-- `docs:` actualización del README o documentación.  
-- `refactor:` mejora del código existente sin alterar funcionalidad.
-
----
-
-## 📸 Créditos y Recursos Visuales
-
-Imágenes y recursos gráficos provienen de bancos de imágenes libres de derechos o generados con fines académicos.  
-Todos los elementos visuales son de uso ilustrativo para la maqueta del proyecto.
-
----
-
-## 🧑‍💻 Desarrollador
-
-**Proyecto académico desarrollado por:**  
-👤 *Agatonn10*  
-📧 *gutierrezagaton@gmail.com*  
-🔗 [GitHub](https://github.com/agatonn10)
-
----
-
-## ✅ Resultado Esperado
-
-El proyecto cumple con los lineamientos solicitados por **LuxTime**, incluyendo:
-
-- Diseño completamente **responsive**.  
-- **Componentes interactivos simulados** (sin JS funcional).  
-- **HTML/CSS nativo**, sin frameworks ni librerías externas.  
-- **Documentación clara y estructurada** en este README.  
-
----
-
+1. Incorporar fotografías propias o recursos con licencia adecuada para cada producto.
+2. Implementar filtros reales en el catálogo.
+3. Conectar el formulario a un servicio seguro de recepción de mensajes, si el proyecto lo requiere.
+4. Revisar accesibilidad, rendimiento y comportamiento en distintos tamaños de pantalla.
+5. Unificar el sistema visual de las cuatro páginas.
