@@ -75,7 +75,7 @@ header .menu a {
 }
 
 
-.banner-text button {
+.banner-cta {
   background-color: #0071E3;
   color: #fff;
   border: none;
@@ -87,7 +87,7 @@ header .menu a {
 }
 
 
-.banner-text button:hover {
+.banner-cta:hover {
   background-color: #4ba5ff;
 }
 
@@ -262,4 +262,77 @@ footer {
   padding: 20px;
   font-size: 14px;
   color: #aaa;
+}
+
+
+/* Ajustes de accesibilidad y pantallas pequeñas */
+img, video {
+  max-width: 100%;
+}
+
+a:focus-visible, button:focus-visible {
+  outline: 2px solid #7dbbff;
+  outline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  header .menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+  }
+
+  header .menu a {
+    margin: 0;
+  }
+
+  .banner {
+    height: 70vh;
+    min-height: 420px;
+  }
+
+  .banner-text {
+    top: auto;
+    bottom: 8%;
+    left: 50%;
+    width: min(90%, 560px);
+    max-width: none;
+    padding: 22px;
+  }
+
+  .banner-text h2 {
+    font-size: clamp(1.8rem, 7vw, 2.7rem);
+  }
+
+  .destacados .title {
+    font-size: clamp(2rem, 8vw, 3.5rem);
+  }
+
+  .products {
+    padding: 0 18px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  }
+
+  .mision-vision div {
+    width: 100%;
+  }
+
+  .premios {
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
