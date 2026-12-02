@@ -210,3 +210,46 @@ footer {
   justify-content: center;
   border-radius: 150px;
 }
+
+
+.nota-filtros {
+  width: 100%;
+  color: #d0d0d0;
+  text-align: center;
+  font-size: 14px;
+}
+
+header {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+header .menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+
+header .menu a {
+  margin: 0 6px;
+}
+
+@media (max-width: 640px) {
+  header {
+    justify-content: center;
+  }
+
+  .catalogo .title {
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+
+  .catalogo-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  }
+
+  .banners {
+    border-radius: 16px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
