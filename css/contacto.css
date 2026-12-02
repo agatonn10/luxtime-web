@@ -67,7 +67,7 @@
   
   /* ===== FORMULARIO ===== */
   
-  form {
+  form, .form-demo {
     background-color: #1b1b1b;
     border-radius: 12px;
     padding: 30px;
@@ -173,3 +173,45 @@
     margin-top: 60px;
   }
   
+
+.form-note {
+  margin-top: 14px;
+  color: #b8b8b8;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  header .menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+  }
+
+  header .menu a {
+    margin: 0;
+  }
+
+  .contacto {
+    padding: 38px 16px;
+  }
+
+  .contacto .title {
+    font-size: clamp(2rem, 8vw, 2.7rem);
+  }
+
+  .contacto-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  form, .form-demo, .info {
+    padding: 22px;
+  }
+}
