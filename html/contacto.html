@@ -26,7 +26,7 @@
 
     <div class="contacto-grid">
       <!-- FORMULARIO -->
-      <form id="form-contacto" novalidate>
+      <form id="form-contacto">
         <div class="campo">
           <label for="nombre">Nombre completo</label>
           <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
@@ -48,6 +48,7 @@
         </div>
 
         <button type="submit" class="btn">Enviar mensaje</button>
+        <p class="form-note">Formulario demostrativo: los datos no se envían ni se almacenan.</p>
       </form>
 
       <!-- INFO DE CONTACTO -->
@@ -72,13 +73,5 @@
     <p>© 2025 LuxTime | Todos los derechos reservados.</p>
   </footer>
 
-  <script>
-    const form = document.getElementById('form-contacto');
-    form.addEventListener('submit', e => {
-      e.preventDefault();
-      alert('¡Mensaje enviado correctamente!');
-      form.reset();
-    });
-  </script>
 </body>
 </html>
