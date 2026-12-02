@@ -173,3 +173,37 @@
     margin-top: 60px;
   }
   
+
+header {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+header .menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 12px;
+}
+
+header .menu a {
+  margin: 0 6px;
+}
+
+@media (max-width: 640px) {
+  header {
+    justify-content: center;
+  }
+
+  .contacto .title {
+    font-size: clamp(2rem, 8vw, 2.6rem);
+  }
+
+  .contacto-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  form, .info {
+    padding: 22px;
+  }
+}
