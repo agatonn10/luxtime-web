@@ -1,4 +1,5 @@
 *{
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
@@ -116,4 +117,56 @@ footer {
   padding: 20px;
   font-size: 14px;
   color: #aaa;
+}
+
+
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  header .menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+  }
+
+  header .menu a {
+    margin: 0;
+  }
+
+  main.historia {
+    padding: 28px 16px;
+  }
+
+  section h2 {
+    font-size: 24px;
+  }
+
+  .mision-vision div {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .premios {
+    flex-wrap: wrap;
+  }
+
+  .premios img {
+    width: 100%;
+  }
 }
