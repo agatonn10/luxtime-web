@@ -117,3 +117,52 @@ footer {
   font-size: 14px;
   color: #aaa;
 }
+
+
+.aviso-prototipo {
+  margin: 0 auto 32px;
+  padding: 12px 16px;
+  max-width: 1000px;
+  border: 1px solid #555;
+  border-radius: 10px;
+  color: #d6d6d6;
+  background: #242424;
+  font-size: 14px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+header .menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 14px;
+}
+
+header .menu a {
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  header {
+    justify-content: center;
+  }
+
+  header .menu a {
+    margin: 0 6px;
+  }
+
+  .mision-vision div {
+    width: 100%;
+  }
+
+  .premios {
+    flex-wrap: wrap;
+  }
+}
