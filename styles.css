@@ -1,14 +1,17 @@
 /* ESTILO GENERAL: */
 * {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
   font-family: Arial, sans-serif;
-  overflow-x: hidden;
 }
 
 body{
+  min-width: 320px;
+  overflow-x: clip;
   background: #1d1d1f;
   color: #fff;
+  line-height: 1.5;
 }
 
 header {
@@ -16,7 +19,10 @@ header {
   background: #1d1d1f ;
   color: white;
   display: flex;
+  align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
 }
 
 header .menu a {
@@ -75,7 +81,8 @@ header .menu a {
 }
 
 
-.banner-text button {
+.banner-text button,
+.banner-text .banner-cta {
   background-color: #0071E3;
   color: #fff;
   border: none;
@@ -87,7 +94,8 @@ header .menu a {
 }
 
 
-.banner-text button:hover {
+.banner-text button:hover,
+.banner-text .banner-cta:hover {
   background-color: #4ba5ff;
 }
 
@@ -262,4 +270,87 @@ footer {
   padding: 20px;
   font-size: 14px;
   color: #aaa;
+}
+
+
+/* Ajustes responsive y accesibilidad */
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+.banner-text .banner-cta {
+  display: inline-block;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  header .menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+  }
+
+  header .menu a {
+    margin: 0;
+  }
+
+  .banner {
+    min-height: 560px;
+    height: 75vh;
+  }
+
+  .banner-text {
+    top: auto;
+    bottom: 8%;
+    width: min(90%, 560px);
+    max-width: none;
+    padding: 22px;
+  }
+
+  .banner-text h2 {
+    font-size: clamp(1.8rem, 7vw, 2.6rem);
+  }
+
+  .destacados .title {
+    font-size: clamp(2rem, 7vw, 3rem);
+    line-height: 1.1;
+    padding: 24px 20px;
+    margin: 0;
+  }
+
+  .products {
+    width: min(100% - 32px, 560px);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 18px;
+  }
+
+  main.historia {
+    padding: 28px 16px;
+  }
+
+  .mision-vision div {
+    width: 100%;
+  }
+
+  .premios {
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .banner {
+    animation: none;
+  }
+
+  .product,
+  .product:hover {
+    transition: none;
+    transform: none;
+  }
 }
